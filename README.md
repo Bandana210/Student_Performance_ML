@@ -160,3 +160,12 @@ Enter the required student information and academic scores to generate a Mathema
 ### Note
 
 Model artifacts (`model.pkl` and `preprocessor.pkl`) are generated during training. Run the training pipeline before starting the application if these files are not already available.
+
+
+## Learning Resources & Acknowledgement
+
+This project was initially developed by following a YouTube tutorial. The tutorial provided the foundation for understanding the end-to-end machine learning project structure, modular pipeline implementation, and Flask integration.
+
+I used the project as a learning exercise to understand the individual components, experiment with the workflow, and strengthen my practical understanding of machine learning development.
+
+
